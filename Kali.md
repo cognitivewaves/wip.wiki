@@ -51,6 +51,7 @@
 * msfvenom
 * radare2
 * searchsploit
+
 # 03 - Initial Access
 * commix
 * dns-rebind
@@ -58,23 +59,28 @@
 * metasploit-framework
 * setoolkit
 * sqlmap
+
 # 04 - Execution
 * metasploit-framework
 * powsersploit
+
 # 05 - Persistence
 * laudanum
 * webshells
 * weevely
+
 # 06 - Privilege Execution
 * linpeas
 * metasploit-framework
 * peass
 * unix-privesc-check
 * winpeas
+
 # 07 - Defense Evasion
 * exe2hex
 * macchanger
 * msfvenom
+
 # 08 - Credential Access
 ## Brute Force
 * hydra
@@ -117,13 +123,170 @@
 * pixiewps
 * reaver
 * wifite
+
 # 09 - Discovery
+## Account Discovery
+* smtp-user-enum
+## Active Directory
+* bloodhound-python 
+## Databases
+* impacket-mssqlclient
+* mysql
+* sqlitebrowser
+## Network Service Discovery
+* amass
+* ike-scan
+* masscan
+* nmap
+* sslscan
+* sslyze
+* unicornscan
+* zenmap
+## Network Share Discovery
+* enum4linux
+* nbtscan
+* netexec
+* smbclient
+* smbmap
+## Network Sniffing
+* arpspoof
+* dnschef
+* dsniff
+* netsniff-ng
+* scapy
+* tcpdump
+* wireshark
+## Remote System Discovery
+* arping
+* atk6-thcping6
+* fierce
+* fping
+* hping3
+## SMTP
+* smtp-user-enum
+* swaks
+## SNMP
+* onesixtyone
+* snmp-check
+## System Network Configuration
+* netdiscover
+* netmask
+* tcpreplay
+* wafw00f
+## VoIP
+* voiphopper
+
 # 10 - Lateral Movement
+## Pass-the-Hash
+* evil-winrm
+* impacket-scripts
+* mimikatz
+* netexec
+* passing-the-hash
+* responder
+* smbmap
+* xfreerdp3
+
 # 11 - Collection
+* ettrcap-pkexec
+* ssldump
+* sslsplit
+
 # 12 - Command and Control
+## Application Layer Protocol
+* cadaver
+* evil-winrm
+* impacket-scripts
+* minicom
+* netexec
+* smbclient
+* xfreerdp3
+## Non-Application Layer Protocol
+* dbd
+* netcat
+* sbd
+* socat
+## Protocol Tunneling
+* dns2tcpc
+* dns2tcpd
+* idoine-client-start
+* miredo
+* proxychains4
+* proxytunnel
+* ptunnel
+* pwnat
+* sslh
+* stunnel4
+* udptunnel
+## Other
+* powershell-empire
+* starkiller
+
 # 13 - Exfiltration
+* impacket-smbserver
+* netcat
+
 # 14 - Impact
+* scapy
+
 # 15 - Forensics
+## Forensic Carving Tools
+* magicrescue
+* scalpel
+* scrounge-ntfs
+## Forensic Imaging Tools
+* guymager
+## PDF Forensic Tools
+* pdfid
+* pdfparser
+## Sleuth Kit Suite
+* autopsy
+* blkcalc
+* blkcat
+* blkls
+* blkstat
+* ffind
+* fls
+* fsstat
+* hfind
+* icat
+* ifind
+* ils
+* img_cat
+* img_stat
+* istat
+* jcat
+* jls
+* mactime
+* mmcat
+* mmls
+* mmstat
+* sigfind
+* sorter
+* srch_strings
+* tsk_comparedir
+* tsk_gettimes
+* tsk_loaddb
+* tsk_recover
+## Other
+* binwalk
+* bulk_extractor
+* hashdeep
+
 # 16 - Services and Other Tools
+## Kali and OffSec Links
+## Reporting Tools
+* cherrytree
+* cutycpat
+* faraday
+* maltego (installer)
+* pipal
+* recordmydesktop
+## System Services
+* faraday
+* faraday-stop
+* gophish
+* gophish-stop
+
 
 
