@@ -25,3 +25,23 @@ Compute the rate, given the amount and principal.
 
 $r = \left(\frac{A}{P}\right)^\frac{1}{t}-1$
 
+# DCF
+General DCF Formula\
+$DCF = \sum_{t=1}^{n} \frac{CF_0 \times (1 + g)^t}{(1 + r)^t}$
+
+Terminal Value (TV) Calculation\
+$TV_n = \frac{\text{CF}_{n+1}}{r - g}$
+
+Where $CFn+1$ is the cash flow in year $n+1$, calculated as\
+$CF_{n+1} = CF_0 \times (1 + g)^{n+1}$
+
+Present Value of Terminal Value\
+$\text{PV of TV} = \frac{\text{TV}_n}{(1 + r)^n}$
+
+Complete DCF with Terminal Value\
+$DCF = \sum_{t=1}^{n} \frac{CF_0 \times (1 + g)^t}{(1 + r)^t} + \frac{\text{TV}_n}{(1 + r)^n}$
+
+
+
+
+
