@@ -1,6 +1,6 @@
-**1. Copyright**
+# 1. Copyright
 
-**2. Penetration Testing with Kali Linux: General Course Information**
+# 2. Penetration Testing with Kali Linux: General Course Information
 
     2.1 Getting Started with PWK  
         2.1.1 PWK Course Materials
@@ -26,7 +26,7 @@
         2.3.7 Challenge Lab Preparation  
     2.4 Wrapping Up
 
-**3. Introduction To Cybersecurity**
+# 3. Introduction To Cybersecurity
 
     3.1 The Practice of Cybersecurity  
         3.1.1 Challenges in Cybersecurity
@@ -61,7 +61,7 @@
         3.6.3 Cybersecurity Career Opportunities: Build  
     3.7 What’s Next?
 
-**4. Effective Learning Strategies**
+# 4. Effective Learning Strategies
 
     4.1 Learning Theory
         4.1.1 What We Know and What We Don’t
@@ -99,7 +99,7 @@
         4.7.5 Find a Community of Co-Learners
         4.7.6 Study Your Own Studies
 
-**5. Report Writing for Penetration Testers**
+# 5. Report Writing for Penetration Testers
 
     5.1 Understanding Note-Taking
         5.1.1 Penetration Testing Deliverables
@@ -117,7 +117,7 @@
         5.2.6 Technical Findings and Recommendation
         5.2.7 Appendices, Further Information, and References
 
-**6. Information Gathering**
+# 6. Information Gathering
 
     6.1 The Penetration Testing Lifecycle
     6.2 Passive Information Gathering
@@ -136,7 +136,7 @@
         6.3.6 SNMP Enumeration  
     6.4 Wrapping Up
 
-**7. Vulnerability Scanning**
+# 7. Vulnerability Scanning
 
     7.1 Vulnerability Scanning Theory
         7.1.1 How Vulnerability Scanners Work
@@ -154,7 +154,7 @@
         7.3.2 Working with NSE Scripts
     7.4 Wrapping Up
 
-**8. Introduction to Web Application Attacks**
+# 8. Introduction to Web Application Attacks
 
     8.1 Web Application Assessment Methodology
     8.2 Web Application Assessment Tools
@@ -174,7 +174,7 @@
         8.4.5 Privilege Escalation via XSS
     8.5 Wrapping Up
 
-**9. Common Web Application Attacks**
+# 9. Common Web Application Attacks
 
     9.1 Directory Traversal
         9.1.1 Absolute vs Relative Paths
@@ -191,7 +191,7 @@
         9.4.1 OS Command Injection
     9.5 Wrapping Up
 
-**10. SQL Injection Attacks**
+# 10. SQL Injection Attacks
 
     10.1 SQL Theory and Databases
         10.1.1 SQL Theory Refresher
@@ -205,7 +205,7 @@
         10.3.2 Automating the Attack
     10.4 Wrapping Up
 
-**11. Client-side Attacks**
+# 11. Client-side Attacks
 
     11.1 Target Reconnaissance
         11.1.1 Information Gathering
@@ -218,7 +218,7 @@
         11.3.1 Obtaining Code Execution via Windows Library Files
     11.4 Wrapping Up
 
-**12. Antivirus Evasion**
+# 12. Antivirus Evasion
 
     12.1 Antivirus Software Key Components and Operations
         12.1.1 Known vs Unknown Threats
@@ -233,7 +233,7 @@
         12.3.3 Automating the Process
     12.4 Wrapping Up
 
-**13. Password Attacks**
+# 13. Password Attacks
 
     13.1 Attacking Network Services Logins
         13.1.1 SSH and RDP
@@ -250,7 +250,7 @@
         13.3.3 Cracking Net-NTLMv2
         13.3.4 Relaying Net-NTLMv2
 
-**14. Fixing Exploits (Adapting Public Exploits)**
+# 14. Fixing Exploits (Adapting Public Exploits)
 
     14.1 Fixing Memory Corruption Exploits
         14.1.1 Buffer Overflow in a Nutshell
@@ -264,7 +264,7 @@
         14.2.3 Troubleshooting the “index out of range” Error
     14.3 Wrapping Up
 
-**15. Locating Public Exploits**
+# 15. Locating Public Exploits
 
     15.1 Getting Started
         15.1.1 A Word of Caution
@@ -281,7 +281,7 @@
         15.4.1 Putting It Together
     15.5 Wrapping Up
 
-**16. Windows Privilege Escalation**
+# 16. Windows Privilege Escalation
 
     16.1 Enumerating Windows
         16.1.1 Understanding Windows Privileges and Access Control Mechanisms
@@ -298,7 +298,7 @@
         16.3.2 Using Exploits
     16.4 Wrapping Up
 
-**17. Linux Privilege Escalation**
+# 17. Linux Privilege Escalation
 
     17.1 Enumerating Linux
         17.1.1 Understanding Files and User Privileges on Linux
@@ -316,7 +316,7 @@
         17.4.3 Exploiting Kernel Vulnerabilities
     17.5 Wrapping Up
 
-**18. Port Redirection and SSH Tunneling**
+# 18. Port Redirection and SSH Tunneling
 
     18.1 Why Port Redirection and Tunneling?
     18.2 Port Forwarding with Linux Tools
@@ -335,7 +335,7 @@
         18.4.3 Netsh
     18.5 Wrapping Up
 
-**19. Tunneling Through Deep Packet Inspection**
+# 19. Tunneling Through Deep Packet Inspection
 
     19.1 HTTP Tunneling Theory and Practice
         19.1.1 HTTP Tunneling Fundaments
@@ -345,7 +345,7 @@
         19.2.2 DNS Tunneling with Chisel
     19.3 Wrapping Up
 
-**20. The Metasploit Framework**
+# 20. The Metasploit Framework
 
     20.1 Getting Familiar with Metasploit
         20.1.1 Setup and Work with MSF
@@ -363,7 +363,7 @@
         20.4.1 Resource Scripts
     20.5 Wrapping Up
 
-**21. Active Directory Introduction and Enumeration**
+# 21. Active Directory Introduction and Enumeration
 
     21.1 Active Directory - Introduction
         21.1.1 Enumeration - Defining our Goals
@@ -383,7 +383,7 @@
         21.4.2 Analysing Data using BloodHound
     21.5 Wrapping Up
 
-**22. Attacking Active Directory Authentication**
+# 22. Attacking Active Directory Authentication
 
     22.1 Understanding Active Directory Authentication
         22.1.1 NTLM Authentication
@@ -397,7 +397,7 @@
         22.2.5 Domain Controller Synchronization
     22.3 Wrapping Up
 
-**23. Lateral Movement in Active Directory**
+# 23. Lateral Movement in Active Directory
 
     23.1 Active Directory Lateral Movement Techniques
         23.1.1 WMI and WinRM
@@ -411,7 +411,7 @@
         23.2.2 Shadow Copies
     23.3 Wrapping Up
 
-**24. Assembling the Pieces**
+# 24. Assembling the Pieces
 
     24.1 Enumerating the Public Network
         24.1.1 MAILSRV1
@@ -433,5 +433,5 @@
         24.6.2Lateral Movement
     24.7 Wrapping Up
 
-**25. Trying Harder: The Challenge Labs**
+# 25. Trying Harder: The Challenge Labs
 
