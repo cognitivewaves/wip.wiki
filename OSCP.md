@@ -22,7 +22,7 @@
 [22. Attacking Active Directory Authentication](#22-Attacking-Active-Directory-Authentication)  
 [23. Lateral-Movement in Active Directory](23-Lateral-Movement-in-Active-Directory)  
 [24. Assembling the Pieces](#24-Assembling-the-Pieces)  
-[25. Trying Harder - The Challenge Labs](25-Trying-Harder---The-Challenge-Labs)  
+[25. Trying Harder - The Challenge Labs](#25-Trying-Harder---The-Challenge-Labs)  
 
 # 1. Copyright
 
