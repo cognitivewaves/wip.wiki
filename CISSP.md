@@ -307,4 +307,120 @@ Conduct or Facilitate Security Audits
 Summary 
 ```
 
-
+# Domain 7: Security Operations 
+```
+Understand and Comply with Investigations 
+    Evidence Collection and Handling 
+    Reporting and Documentation 
+    Investigative Techniques 
+    Digital Forensics Tools, Tactics, and Procedures 
+    Artifacts 
+Conduct Logging and Monitoring Activities 
+    Intrusion Detection and Prevention 
+    Security Information and Event Management 
+    Continuous Monitoring 
+    Egress Monitoring 
+    Log Management 
+    Threat Intelligence 
+    User and Entity Behavior Analytics 
+Perform Configuration Management 
+    Provisioning 
+    Asset Inventory 
+    Baselining 
+    Automation 
+Apply Foundational Security Operations Concepts 
+    Need-to-Know/Least Privilege 
+    Separation of Duties and Responsibilities 
+    Privileged Account Management 
+    Job Rotation 
+    Service-Level Agreements 
+Apply Resource Protection 
+    Media Management 
+    Media Protection Techniques 
+Conduct Incident Management 
+    Incident Management Plan 
+    Detection 
+    Response 
+    Mitigation 
+    Reporting 
+    Recovery 
+    Remediation 
+    Lessons Learned 
+Operate and Maintain Detective and Preventative Measures 
+    Firewalls 
+    Intrusion Detection Systems and Intrusion Prevention Systems 
+    Whitelisting/Blacklisting 
+    Third-Party-Provided Security Services 
+    Sandboxing 
+    Honeypots/Honeynets 
+    Anti-malware 
+    Machine Learning and Artificial Intelligence Based Tools
+Implement and Support Patch and Vulnerability Management 
+    Patch Management 
+    Vulnerability Management 
+Understand and Participate in Change Management Processes 
+Implement Recovery Strategies 
+    Backup Storage Strategies 
+    Recovery Site Strategies 
+    Multiple Processing Sites 
+    System Resilience, High Availability, Quality of Service, and Fault Tolerance 
+Implement Disaster Recovery Processes 
+    Response 
+    Personnel 
+    Communications 
+    Assessment 
+    Restoration 
+    Training and Awareness 
+    Lessons Learned 
+Test Disaster Recovery Plans 
+    Read-through/Tabletop 
+    Walkthrough 
+    Simulation 
+    Parallel 
+    Full Interruption 
+Participate in Business Continuity Planning and Exercises 
+Implement and Manage Physical Security 
+    Perimeter Security Controls 
+    Internal Security Controls 
+Address Personnel Safety and Security Concerns 
+    Travel 
+    Security Training and Awareness 
+    Emergency Management 
+    Duress 
+Summary 
+```
+# Domain 8: Software Development Security 
+```
+Understand and Integrate Security in the Software Development Life Cycle (SDLC) 
+    Development Methodologies 
+    Maturity Models 
+    Operation and Maintenance 
+    Change Management 
+    Integrated Product Team 
+Identify and Apply Security Controls in Software Development Ecosystems 
+    Programming Languages 
+    Libraries 
+    Toolsets 
+    Integrated Development Environment 
+    Runtime 
+    Continuous Integration and Continuous Delivery 
+    Security Orchestration, Automation, and Response 
+    Software Configuration Management 
+    Code Repositories 
+    Application Security Testing 
+Assess the Effectiveness of Software Security 
+    Auditing and Logging of Changes 
+    Risk Analysis and Mitigation 
+Assess Security Impact of Acquired Software 
+    Commercial Off-the-Shelf 
+    Open Source 
+    Third-Party 
+    Managed Services (SaaS, IaaS, PaaS) 
+Define and Apply Secure Coding Guidelines and Standards 
+    Security Weaknesses and Vulnerabilities at the Source-Code Level 
+    Security of Application Programming Interfaces 
+    API Security Best Practices 
+    Secure Coding Practices 
+    Software-Defined Security 
+Summary 
+```
