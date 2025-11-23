@@ -105,3 +105,120 @@ Determine Data Security Controls and Compliance Requirements
     Data Protection Methods
 Summary
 ```
+
+# Domain 3: Security Architecture and Engineering
+```
+Research, Implement, and Manage Engineering Processes Using Secure Design Principles
+    ISO/IEC 19249
+    Threat Modeling
+    Secure Defaults
+    Fail Securely
+    Separation of Duties
+    Keep It Simple
+    Trust, but Verify
+    Zero Trust
+    Privacy by Design
+    Shared Responsibility
+    Defense in Depth
+Understand the Fundamental Concepts of Security Models
+    Primer on Common Model Components
+    Information Flow Model
+    Noninterference Model
+    Bell–LaPadula Model
+    Biba Integrity Model
+    Clark–Wilson Model
+    Brewer–Nash Model
+    Take-Grant Model
+Select Controls Based Upon Systems Security Requirements
+Understand Security Capabilities of Information Systems
+    Memory Protection
+    Secure Cryptoprocessor
+Assess and Mitigate the Vulnerabilities of Security Architectures, Designs, and Solution Elements
+    Client-Based Systems
+    Server-Based Systems
+    Database Systems
+    Cryptographic Systems
+    Industrial Control Systems
+    Cloud-Based Systems
+    Distributed Systems
+    Internet of Things
+    Microservices 
+    Containerization 
+    Serverless 
+    Embedded Systems 
+    High-Performance Computing Systems 
+    Edge Computing Systems 
+    Virtualized Systems 
+Select and Determine Cryptographic Solutions 
+    Cryptography Basics 
+    Cryptographic Lifecycle 
+    Cryptographic Methods 
+    Public Key Infrastructure 
+    Key Management Practices 
+    Digital Signatures and Digital Certificates 
+    Nonrepudiation 
+    Integrity 
+Understand Methods of Cryptanalytic Attacks 
+    Brute Force 
+    Ciphertext Only 
+    Known Plaintext 
+    Chosen Plaintext Attack 
+    Frequency Analysis 
+    Chosen Ciphertext 
+    Implementation Attacks 
+    Side-Channel Attacks 
+    Fault Injection 
+    Timing Attacks 
+    Man-in-the-Middle 
+    Pass the Hash 
+    Kerberos Exploitation 
+    Ransomware 
+Apply Security Principles to Site and Facility Design 
+Design Site and Facility Security Controls 
+    Wiring Closets/Intermediate Distribution Facilities 
+    Server Rooms/Data Centers 
+    Media Storage Facilities 
+    Evidence Storage 
+    Restricted and Work Area Security 
+    Utilities and Heating, Ventilation, and Air Conditioning 
+    Environmental Issues 
+    Fire Prevention, Detection, and Suppression 
+Summary 
+```
+# Domain 4: Communication and Network Security 
+```
+Assess and Implement Secure Design Principles in Network Architectures 
+    Open System Interconnection and Transmission Control Protocol/Internet Protocol Models 
+    The OSI Reference Model 
+    The TCP/IP Reference Model 
+    Internet Protocol Networking 
+    Secure Protocols 
+    Implications of Multilayer Protocols 
+    Converged Protocols 
+    Microsegmentation 
+    Wireless Networks 
+    Cellular Networks 
+    Content Distribution Networks 
+Secure Network Components 
+    Operation of Hardware 
+    Repeaters, Concentrators, and Amplifiers 
+    Hubs 
+    Bridges 
+    Switches 
+    Routers 
+    Gateways 
+    Proxies 
+    Transmission Media 
+    Network Access Control 
+    Endpoint Security 
+    Mobile Devices 
+Implement Secure Communication Channels According to Design 
+    Voice 
+    Multimedia Collaboration 
+    Remote Access 
+    Data Communications 
+    Virtualized Networks 
+    Third
+    Connectivity 
+Summary
+```
