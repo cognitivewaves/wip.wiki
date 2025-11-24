@@ -1,4 +1,4 @@
-1. [[BCAA Certified Security Penetration Tester]]
+1. [[BCAA]]
 2. [[Kali]]
 3. [[OSCP]]
 4. [[CISSP]]
