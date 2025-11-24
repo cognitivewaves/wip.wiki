@@ -1,4 +1,5 @@
-BRIT CERTIFICATIONS AND ASSESSMENTS (UK) (BCAA)
+Brit Certifications And Assessments (UK) (BCAA)
+Certified Security Penetration Tester
 
 # Information Gathering and Enumeration
 * dnsrecon
